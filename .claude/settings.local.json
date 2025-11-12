@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(move next.config.mjs next.config.ts)",
+      "Bash(tree:*)",
+      "mcp__playwright__browser_navigate",
+      "mcp__playwright__browser_wait_for",
+      "mcp__playwright__browser_snapshot",
+      "mcp__playwright__browser_click",
+      "Bash(pnpm add:*)",
+      "mcp__playwright__browser_take_screenshot",
+      "Bash(ls:*)",
+      "WebFetch(domain:docs.convex.dev)",
+      "WebFetch(domain:stack.convex.dev)",
+      "mcp__context7__resolve-library-id",
+      "mcp__context7__get-library-docs"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

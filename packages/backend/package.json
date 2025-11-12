@@ -1,0 +1,26 @@
+{
+  "name": "@workspace/backend",
+  "type": "module",
+  "scripts": {
+    "dev": "convex dev",
+    "setup": "convex dev --until-success"
+  },
+  "exports": {
+    "./convex": "./convex/*"
+  },
+  "devDependencies": {
+    "@types/node": "^20.19.9",
+    "@workspace/typescript-config": "workspace:*",
+    "typescript": "latest"
+  },
+  "dependencies": {
+    "@ai-sdk/elevenlabs": "^1.0.14",
+    "@ai-sdk/openai": "^2.0.42",
+    "@convex-dev/agent": "^0.2.10",
+    "@convex-dev/rag": "^0.5.3",
+    "@qdrant/qdrant-js": "^1.15.1",
+    "ai": "^5.0.60",
+    "convex": "^1.27.3",
+    "zod": "^3.22.4"
+  }
+}
